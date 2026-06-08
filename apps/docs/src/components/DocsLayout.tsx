@@ -4,7 +4,7 @@ import { navigation } from '../lib/navigation.ts'
 import { DocsPage } from '../pages/DocsPage.tsx'
 import { clsx } from 'clsx'
 
-export const DocsLayout = (): JSX.Element => {
+export const DocsLayout = () => {
 	const [location, setLocation] = useLocation()
 
 	return (

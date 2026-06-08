@@ -2,9 +2,10 @@ import { useLocation } from 'wouter'
 import { Button } from '@iiink/trust/components/button.tsx'
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@iiink/trust/components/card.tsx'
 import { Badge } from '@iiink/trust/components/badge.tsx'
-import { InputGroup, InputPrefix, Input } from '@iiink/trust/components/input-group.tsx'
+import { InputGroup } from '@iiink/trust/components/input-group.tsx'
+import { Input } from '@iiink/trust/components/input.tsx'
 
-export const DocsPage = (): JSX.Element => {
+export const DocsPage = () => {
 	const [location] = useLocation()
 
 	// Find active nav item just for title
