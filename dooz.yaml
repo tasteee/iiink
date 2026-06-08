@@ -1,0 +1,20 @@
+commands:
+  - name: watch all
+    description: Watch all packages for changes and rebuild as needed.
+    input: watch all
+    output: turbo watch
+
+  - name: build all
+    description: Build all packages for production
+    input: build all
+    output: turbo build
+
+  - name: build packages
+    description: Build all packages for production
+    input: build <name>
+    output: turbo build <name>
+
+  - name: start package
+    description: Start a package in development mode
+    input: start <name>
+    output: turbo start <name>

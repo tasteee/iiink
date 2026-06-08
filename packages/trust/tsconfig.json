@@ -1,0 +1,11 @@
+{
+	"extends": "@iiink/configurations/tsconfig.react-library.json",
+	"compilerOptions": {
+		"jsx": "react",
+		"outDir": "build",
+		"rootDir": "source",
+		"strictNullChecks": true
+	},
+	"include": ["source"],
+	"exclude": ["node_modules", "build", "dist", "test", "**/*.test.tsx", "**/*.spec.tsx"]
+}

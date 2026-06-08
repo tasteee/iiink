@@ -1,0 +1,17 @@
+{
+	"name": "@iiink/configurations",
+	"version": "0.0.0",
+	"private": true,
+	"license": "MIT",
+	"publishConfig": {
+		"access": "public"
+	},
+	"exports": {
+		"./tsconfig.react-library.json": "./tsconfig.react-library.json",
+		"./tsconfig.react-app.json": "./tsconfig.react-app.json",
+		"./tsconfig.node-library.json": "./tsconfig.node-library.json",
+		"./tsconfig.node-app.json": "./tsconfig.node-app.json",
+		"./tsconfig.base.json": "./tsconfig.base.json",
+		"./tsconfig.nextjs.json": "./tsconfig.nextjs.json"
+	}
+}
