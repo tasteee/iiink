@@ -28,7 +28,7 @@ export const DocsPage = (): JSX.Element => {
 					Preview
 				</h2>
 
-				<div className="flex min-h-[350px] w-full items-center justify-center rounded-xl border border-[#e5e4e7] bg-[#fbfcfa] p-10">
+				<div className="flex min-h-87.5 w-full items-center justify-center rounded-xl border border-[#e5e4e7] bg-[#fbfcfa] p-10">
 					{location.includes('/button') && (
 						<div className="flex flex-wrap items-center gap-4">
 							<Button>Default</Button>
@@ -40,7 +40,7 @@ export const DocsPage = (): JSX.Element => {
 					)}
 
 					{location.includes('/card') && (
-						<Card className="w-[350px]">
+						<Card className="w-87.5">
 							<CardHeader>
 								<CardTitle>Create project</CardTitle>
 								<CardDescription>Deploy your new project in one-click.</CardDescription>
